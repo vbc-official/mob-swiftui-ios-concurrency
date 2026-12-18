@@ -1,0 +1,17 @@
+{
+  "name": "mob-swiftui-ios-concurrency",
+  "displayName": "Native iOS Development with SwiftUI and Structured Concurrency (Phát triển iOS Native với SwiftUI và Structured Concurrency)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-swiftui-ios-concurrency",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Native iOS Development with SwiftUI and Structured Concurrency | Phát triển iOS Native với SwiftUI và Structured Concurrency - Xây dựng ứng dụng iOS native phản hồi nhanh bằng SwiftUI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-swiftui-ios-concurrency (Phát triển iOS Native với SwiftUI và Structured Concurrency) to my current task",
+    "Validate inputs and checklist for mob-swiftui-ios-concurrency"
+  ]
+}
